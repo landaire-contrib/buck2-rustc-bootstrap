@@ -4,8 +4,8 @@ load("@prelude//toolchains:cxx.bzl", "CxxToolsInfo")
 load("//stage1:defs.bzl", "RustDistInfo")
 
 # The LLVM fork that the compiler links, as a GitHub archive of the commit.
-_LLVM_COMMIT = "7bdf5288f7257ac288023a63181a13bbca06d264"
-_LLVM_SHA256 = "3d097e30ccfcd3c006a7b573227bd885d7f3fa75ec75b4717251ed01019400ac"
+_LLVM_COMMIT = "8940f4c775f2619f37aa1da8d2e20781eb98fee3"
+_LLVM_SHA256 = "b618a4e85d1068c13f897c9628290a75d2dc0d92715c85e8cda3aec522560b3a"
 
 # The build tools of the LLVM build, by host os and cpu.
 _CMAKE_VERSION = "3.31.8"
